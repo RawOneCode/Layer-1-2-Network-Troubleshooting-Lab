@@ -1,0 +1,9 @@
+# No third-party dependencies required for core scripts (standard library only)
+# Python >= 3.10 recommended
+
+# For GNS3 API integration (lab_setup.py in production mode):
+requests>=2.31.0
+
+# Optional — for SSH-based device control:
+# paramiko>=3.4.0
+# netmiko>=4.3.0
